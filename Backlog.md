@@ -1,5 +1,6 @@
 ### Backlog
 | Responsable | Historia de Usuario | Descripción|
 | ------------- | ------------- | ------------- |
-| Contenido de la celda  | Contenido de la celda  | Contenido de la celda  |
-| Contenido de la celda  | Contenido de la celda  | Contenido de la celda  |
+| Juan Oliveros  | Agregar Paciente Registrado  | Como Subdirectora de servicios de Salud cuando seleccione la opción ingresar paciente registrado dado que el sistema opera con normalidad quiero ingresar un paciente registrado a cualquiera de nuestras sedes para que el paciente pueda ser atendido esto debe suceder en máximo 3 minutos  |
+| Juan Oliveros  | Generar Reporte Financiero  | Como Directora General, cuando seleccione la opción tablero de control dado que el sistema está en operación normal quiero ver los indicadores financieros para tomar decisiones estratégicas del negocio. Esto debe suceder en menos de 1 minuto.  |
+| Juan Oliveros  | Generar Reporte de Operación  | Como Directora General, cuando seleccione el tablero de control de operación dado que el sistema opera normalmente quiero ver los indicadores de operación de servicios de salud para identificar las fallas en operación de servicios de salud esto debe suceder en menos de un minuto.  |
