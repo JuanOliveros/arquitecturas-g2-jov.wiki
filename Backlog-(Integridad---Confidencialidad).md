@@ -7,8 +7,8 @@
 | Dario Herrera  |  Solicitar cita médica |  **Como** paciente de la clínica **cuando** solicito una cita médica **dado** que el sistema opera normalmente **quiero** que solo yo pueda modificar o eliminar la fecha asignada para la cita médica **para** asegurar que este espacio se ajusta a mis necesidades **Esto** debe suceder el 100% de la veces.  |
 | Dario Herrera   |  Acceder a historia clínica |**Como** subdirectora de servicios de salud **cuando** se solicita acceso a la historia clínica de un paciente **dado** que el sistema opera normalmente **quiero** que solo personal autorizado y médicos tratantes puedan acceder a la historia clínica de un paciente  **para** asegurar la confidencialidad de la información personal de cada paciente **Esto** debe suceder el 100% de la veces. |
 | Dario Herrera   |  Asignar tratamiento a paciente |**Como** médico **cuando** asigno tratamiento a paciente **dado** que el sistema opera normalmente **quiero** que solo yo pueda asignar nuevos tratamientos a un paciente  **para** que este solo reciba tratamientos autorizados y que le sean de beneficio **Esto** debe suceder el 100% de la veces.|
-| Anderson Cáceres  |   |   |
-| Anderson Cáceres  |   |   |
+| Anderson Cáceres  | Reservar quirófano | **Como** cirujano plástico de la clínica **cuando** genere una reserva de un quirófano **dado** que el sistema funciona con normalidad **quiero** que solo yo pueda modificar la fecha y hora de la reserva **para** para poder garantizar la atención a mis pacientes. **Esto** debe suceder el 100% de las veces. |
+| Anderson Cáceres  | Reservar quirófano | **Como** cirujano plástico de la clínica **cuando** acceda a una reserva de un quirófano previamente creada por mi **dado** que el sistema funciona con normalidad **quiero** que solo yo pueda modificar la fecha y hora de la reserva **para** para poder garantizar la atención a mis pacientes. **Esto** debe suceder el 100% de las veces. |
 | Anderson Cáceres  |   |   |
 | Joan Blanco  |   |   |
 | Joan Blanco  |   |   |
