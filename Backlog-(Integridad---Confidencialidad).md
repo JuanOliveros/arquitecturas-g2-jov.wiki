@@ -10,6 +10,6 @@
 | Anderson Cáceres  | Reservar quirófano | **Como** cirujano plástico de la clínica **cuando** genere una reserva de un quirófano **dado** que el sistema funciona con normalidad **quiero** que solo yo pueda modificar la fecha y hora de la reserva **para** para poder garantizar la atención a mis pacientes. **Esto** debe suceder el 100% de las veces. |
 | Anderson Cáceres  | Reservar quirófano | **Como** cirujano plástico de la clínica **cuando** acceda a una reserva de un quirófano previamente creada por mi **dado** que el sistema funciona con normalidad **quiero** que solo yo pueda modificar la fecha y hora de la reserva **para** para poder garantizar la atención a mis pacientes. **Esto** debe suceder el 100% de las veces. |
 | Anderson Cáceres  | Consultar Historia clínca | **Como** paciente de la clínica **cuando** se genere una consulta de mi historial clínico **dado** que el sistema funciona con normalidad **quiero** que solo el personal de la salud en la clínica pueda ver su contenido **para** conservar mi privacidad. **Esto** debe suceder el 100% de las veces. |
-| Joan Blanco  |   |   |
+| Joan Blanco  | Entrega de medicamentos  |  Como paciente de la clínica cuando solicito la entrega de medicamentos dado que el sistema opera normalmente quiero que solo yo pueda modificar la dirección de entrega para garantizar la entrega de los medicamentos Esto debe suceder el 100% de la veces.  |
 | Joan Blanco  |   |   |
 | Joan Blanco  |   |   |
