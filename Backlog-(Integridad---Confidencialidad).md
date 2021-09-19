@@ -9,7 +9,7 @@
 | Dario Herrera   |  Asignar tratamiento a paciente |**Como** médico **cuando** asigno tratamiento a paciente **dado** que el sistema opera normalmente **quiero** que solo yo pueda asignar nuevos tratamientos a un paciente  **para** que este solo reciba tratamientos autorizados y que le sean de beneficio **Esto** debe suceder el 100% de la veces.|
 | Anderson Cáceres  | Reservar quirófano | **Como** cirujano plástico de la clínica **cuando** genere una reserva de un quirófano **dado** que el sistema funciona con normalidad **quiero** que solo yo pueda modificar la fecha y hora de la reserva **para** para poder garantizar la atención a mis pacientes. **Esto** debe suceder el 100% de las veces. |
 | Anderson Cáceres  | Reservar quirófano | **Como** cirujano plástico de la clínica **cuando** acceda a una reserva de un quirófano previamente creada por mi **dado** que el sistema funciona con normalidad **quiero** que solo yo pueda modificar la fecha y hora de la reserva **para** para poder garantizar la atención a mis pacientes. **Esto** debe suceder el 100% de las veces. |
-| Anderson Cáceres  |   |   |
+| Anderson Cáceres  | Consultar Historia clínca | **Como** paciente de la clínica **cuando** se genere una consulta de mi historial clínico **dado** que el sistema funciona con normalidad **quiero** que solo el personal de la salud en la clínica pueda ver su contenido **para** conservar mi privacidad. **Esto** debe suceder el 100% de las veces. |
 | Joan Blanco  |   |   |
 | Joan Blanco  |   |   |
 | Joan Blanco  |   |   |
